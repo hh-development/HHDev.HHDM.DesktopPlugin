@@ -3,4 +3,9 @@
     <Nullable>disable</Nullable>
 	<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
+  <!--
+  <PropertyGroup>
+    <HhPluginHostDirectory>C:\Path\To\HH Data Management</HhPluginHostDirectory>
+  </PropertyGroup>
+  -->
 </Project>
