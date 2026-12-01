@@ -1,4 +1,4 @@
-<Project Sdk="HHDev.DataManagement.PluginSdk/26.1.0-dev">
+<Project Sdk="HHDev.DataManagement.PluginSdk/26.2.15.5212-preview">
   <PropertyGroup>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <ProjectGuid>{F795EA24-82C6-47B2-9C23-6F621AABF155}</ProjectGuid>
